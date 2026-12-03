@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="#" alt="FenceIn Platform" width="250">
-  <h1>🛡️ FenceIn Enterprise OS</h1>
+  <img src="#" alt="Fenceminuq Platform" width="250">
+  <h1>🛡️ Fenceminuq Enterprise OS</h1>
   <p><b>Unified Command & Control Architecture for Industrial Workforce Intelligence</b></p>
 
   [![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
@@ -11,13 +11,13 @@
   [![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
 </div>
 
-FenceIn is an enterprise-grade **Unified Command & Control Architecture** designed for heavy industries, log-yards, classification hubs, and construction sites to securely orchestrate permanent employees and temporary contract workforces. By integrating **multimodal biometrics (facial recognition + fingerprint verification), active geofencing, dual-database data partitioning, and real-time WebSocket syncing**, FenceIn eliminates badging fraud, automates shift enforcement, and yields deep operational intelligence.
+Fenceminuq is an enterprise-grade **Unified Command & Control Architecture** designed for heavy industries, log-yards, classification hubs, and construction sites to securely orchestrate permanent employees and temporary contract workforces. By integrating **multimodal biometrics (facial recognition + fingerprint verification), active geofencing, dual-database data partitioning, and real-time WebSocket syncing**, Fenceminuq eliminates badging fraud, automates shift enforcement, and yields deep operational intelligence.
 
 ---
 
 ## 🚀 Platform Overview
 
-FenceIn acts as a high-security operational command hub. The core architecture segregates high-throughput transaction processing from logging overhead, employing robust local biometrics running ONNX neural models directly on client/edge hardware without third-party cloud dependencies.
+Fenceminuq acts as a high-security operational command hub. The core architecture segregates high-throughput transaction processing from logging overhead, employing robust local biometrics running ONNX neural models directly on client/edge hardware without third-party cloud dependencies.
 
 ---
 
@@ -47,7 +47,7 @@ To keep relational identity pipelines performing under high loads, the platform 
 
 ## 🔐 9-Tier Command & Control RBAC Matrix
 
-FenceIn isolates data and privileges across 9 granular hierarchical tiers:
+Fenceminuq isolates data and privileges across 9 granular hierarchical tiers:
 
 | Tier | Role String | Level Scope | Primary Capabilities |
 | :--- | :--- | :--- | :--- |
@@ -70,20 +70,20 @@ The local databases are seeded with pre-configured accounts mapped to various ro
 ### Platform-Level Accounts (Global Scope)
 | Seeded User ID | Email address | Password | Initial Role |
 | :--- | :--- | :--- | :--- |
-| `PLT001` | `godfrey.cs23@krct.ac.in` | `FenceIN@PLTHead` | **Platform Head** (`PLATFORM_HEAD`) |
-| `PLT002` | `grishnarayanan.cs23@krct.ac.in` | `FenceIN@PLTHead` | **Platform Head** (`PLATFORM_HEAD`) |
-| `PLT003` | `girijesh.cs23@krct.ac.in` | `FenceIN@PLTHead` | **Platform Head** (`PLATFORM_HEAD`) |
+| `PLT001` | `godfrey.cs23@krct.ac.in` | `Fenceminuq@PLTHead` | **Platform Head** (`PLATFORM_HEAD`) |
+| `PLT002` | `grishnarayanan.cs23@krct.ac.in` | `Fenceminuq@PLTHead` | **Platform Head** (`PLATFORM_HEAD`) |
+| `PLT003` | `girijesh.cs23@krct.ac.in` | `Fenceminuq@PLTHead` | **Platform Head** (`PLATFORM_HEAD`) |
 
 ### Tenant-Level Accounts (Seeded Tenant: `SHIELD`)
 | Seeded User ID | Email address | Password | Initial Role |
 | :--- | :--- | :--- | :--- |
-| `SA001` | `superadmin@fencein.app` | `admin123` | **Super Admin** (`SUPER_ADMIN`) |
-| `OA001` | `orgadmin@fencein.app` | `admin123` | **Organization Admin** (`ORG_ADMIN`) |
-| `HR001` | `hr@fencein.app` | `admin123` | **HR Admin** (`HR_ADMIN`) |
-| `SV001` | `supervisor@fencein.app` | `admin123` | **Workforce Supervisor** (`SUPERVISOR`) |
-| `SO001` | `security@fencein.app` | `admin123` | **Security Officer** (`SECURITY_OFFICER`) |
-| `VM001` | `vendor@fencein.app` | `admin123` | **Vendor Manager** (`VENDOR_MANAGER`) |
-| `WRK001` | `worker@fencein.app` | `admin123` | **Contractor / Worker** (`WORKER`) |
+| `SA001` | `superadmin@fenceminuq.app` | `admin123` | **Super Admin** (`SUPER_ADMIN`) |
+| `OA001` | `orgadmin@fenceminuq.app` | `admin123` | **Organization Admin** (`ORG_ADMIN`) |
+| `HR001` | `hr@fenceminuq.app` | `admin123` | **HR Admin** (`HR_ADMIN`) |
+| `SV001` | `supervisor@fenceminuq.app` | `admin123` | **Workforce Supervisor** (`SUPERVISOR`) |
+| `SO001` | `security@fenceminuq.app` | `admin123` | **Security Officer** (`SECURITY_OFFICER`) |
+| `VM001` | `vendor@fenceminuq.app` | `admin123` | **Vendor Manager** (`VENDOR_MANAGER`) |
+| `WRK001` | `worker@fenceminuq.app` | `admin123` | **Contractor / Worker** (`WORKER`) |
 
 > ⚠️ **Production Security Notice:** Pre-configured passwords must be rotated immediately in public/production staging installations.
 
@@ -117,8 +117,8 @@ The local databases are seeded with pre-configured accounts mapped to various ro
 *   Docker or local setups for PostgreSQL and MongoDB
 *   Python 3.10+
 ```bash
-git clone https://github.com/OrionGD/FenceIN.git
-cd FenceIN
+git clone https://github.com/OrionGD/Fenceminuq.git
+cd Fenceminuq
 ```
 
 ### 2. Backend Gateway Setup
@@ -156,7 +156,7 @@ npm run dev
 ## 📂 Project Structure
 
 ```text
-FenceIN/
+Fenceminuq/
 ├── backend/                  # NestJS API Gateway
 │   ├── src/
 │   │   ├── platform/         # Platform dashboard & Provisioning transactions

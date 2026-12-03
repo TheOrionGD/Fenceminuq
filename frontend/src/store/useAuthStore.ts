@@ -74,7 +74,7 @@ export const useAuthStore = create<AuthState>()(
       })),
     }),
     {
-      name: 'fencein-auth-storage',
+      name: 'fenceminuq-auth-storage',
     }
   )
 );

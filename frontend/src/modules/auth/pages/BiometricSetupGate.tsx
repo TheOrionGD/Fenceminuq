@@ -340,7 +340,7 @@ export default function BiometricSetupGate() {
               <Shield className="w-5 h-5 text-brand-400" />
             </div>
             <div className="text-left">
-              <h2 className="text-white font-extrabold text-sm tracking-wide">FENCEIN SYSTEM</h2>
+              <h2 className="text-white font-extrabold text-sm tracking-wide">FENCEMINUQ SYSTEM</h2>
               <div className="text-[9px] font-bold tracking-[0.2em] uppercase text-brand-500">Compliance Gateway</div>
             </div>
           </div>

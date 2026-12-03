@@ -1,7 +1,7 @@
-# FenceIn — Comprehensive System Analysis & Audit Report
+# Fenceminuq — Comprehensive System Analysis & Audit Report
 
 ## 1. Executive Summary
-FenceIn is an enterprise-grade biometric workforce intelligence, physical access control, and contractor management platform designed for industrial, corporate, and high-security temporary workforce environments. The application solves critical challenges in large-scale workforce administration, including attendance fraud, unauthorized access, and complex contractor tracking. It acts as an operational intelligence system integrating facial recognition, fingerprint verification, active geofencing, role-based workflows, offline readiness, and real-time synchronization.
+Fenceminuq is an enterprise-grade biometric workforce intelligence, physical access control, and contractor management platform designed for industrial, corporate, and high-security temporary workforce environments. The application solves critical challenges in large-scale workforce administration, including attendance fraud, unauthorized access, and complex contractor tracking. It acts as an operational intelligence system integrating facial recognition, fingerprint verification, active geofencing, role-based workflows, offline readiness, and real-time synchronization.
 
 ---
 
@@ -40,7 +40,7 @@ The system isolates data and operations through a granular 9-tier role-based acc
 2.  **Review**: A `PLATFORM_HEAD` reviews requests and issues status updates (`PENDING`, `UNDER_REVIEW`, `APPROVED`, `REJECTED`).
 3.  **Atomic Transaction**: Upon approval, the tenant is provisioned via an atomic transaction:
     *   Generates a new `Tenant` record with a unique sequential code (e.g., `OG001`) and slug.
-    *   Creates the tenant's first **`SUPER_ADMIN`** user with a custom ID (e.g., `SA001`) and temporary password (`FenceIN@TempPass123`).
+    *   Creates the tenant's first **`SUPER_ADMIN`** user with a custom ID (e.g., `SA001`) and temporary password (`Fenceminuq@TempPass123`).
     *   Flags the super admin with `mustChangePassword: true` and `biometricPending: true` to mandate profile updates on initial login.
 
 ### 3.3 Multimodal Biometric Verification Pipeline
@@ -118,7 +118,7 @@ The Prisma schema is optimized for multi-tenant isolation and vector indexing:
 ## 6. System Audit Conclusion
 
 **Architecture Rating: Exceptional**
-FenceIn's split architecture successfully resolves the latency and security trade-offs of physical deployments:
+Fenceminuq's split architecture successfully resolves the latency and security trade-offs of physical deployments:
 *   **pgvector** allows fast, relational, transaction-safe face similarity searches within PostgreSQL without needing an external vector database.
 *   **AES encrypted templates** enable exact-match duplicate checks for fingerprints without exposing sensitive keypoints.
 *   **MongoDB offloading** guarantees that transaction processing databases are not slowed down by high-frequency logging of raw telemetry and liveness scores.

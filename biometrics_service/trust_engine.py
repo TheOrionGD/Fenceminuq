@@ -1,5 +1,5 @@
 """
-trust_engine.py — FenceIN Multi-Factor Identity Confidence Engine
+trust_engine.py — Fenceminuq Multi-Factor Identity Confidence Engine
 ==================================================================
 Computes a composite Identity Trust Score from five independent signals,
 replacing the binary "Face Match = Access Granted" model with a calibrated
@@ -29,7 +29,7 @@ import os
 from typing import Optional, Dict, Any
 
 _CACHE_DIR = os.path.dirname(os.path.abspath(__file__))
-_CACHE_DB  = os.path.join(_CACHE_DIR, "fencein_cache.db")
+_CACHE_DB  = os.path.join(_CACHE_DIR, "fenceminuq_cache.db")
 
 # ── Weight constants ──────────────────────────────────────────────────────────
 W_FACE     = 0.40

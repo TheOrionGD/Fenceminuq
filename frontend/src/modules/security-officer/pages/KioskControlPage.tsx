@@ -195,7 +195,7 @@ export default function KioskMode() {
       <div className="absolute top-8 left-8 z-10 flex items-center space-x-3 bg-black/50 p-4 rounded-2xl backdrop-blur-md border border-white/10">
         <ScanFace className="w-8 h-8 text-brand-400" />
         <div>
-          <h1 className="text-xl font-bold text-white tracking-wider">FenceIn Kiosk</h1>
+          <h1 className="text-xl font-bold text-white tracking-wider">Fenceminuq Kiosk</h1>
           <p className="text-xs text-brand-400 font-medium">Biometric Access Point</p>
         </div>
       </div>

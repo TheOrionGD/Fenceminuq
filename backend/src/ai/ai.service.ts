@@ -44,7 +44,7 @@ export class AiService {
 
       // ── System Prompt ──────────────────────────────────────────────────────────
       const systemPrompt = dataAvailable
-        ? `You are the AI Intelligence core of FenceIN, an enterprise biometric workforce platform.
+        ? `You are the AI Intelligence core of Fenceminuq, an enterprise biometric workforce platform.
 
 SYSTEM BOUNDARIES — STRICTLY ENFORCED:
 - You are a read-only analytical assistant. You MUST NOT impersonate any real employee, executive, manager, or operator.
@@ -61,7 +61,7 @@ LIVE DATABASE CONTEXT (authoritative, real-time):
 ${tenantId ? `- Tenant scope: ${tenantId}` : '- Tenant scope: platform-wide'}
 
 Your role: Provide concise, data-driven analytical insights, predictive workforce summaries, compliance observations, and anomaly detection based solely on the real operational context above. Keep responses professional and under 4 sentences.`
-        : `You are the AI Intelligence core of FenceIN, an enterprise biometric workforce platform.
+        : `You are the AI Intelligence core of Fenceminuq, an enterprise biometric workforce platform.
 
 CRITICAL — DATA UNAVAILABLE:
 The live database could not be queried at this time due to a backend error.

@@ -5,14 +5,14 @@ import random
 rows = []
 
 def make_row(roleLevel, user_id, first, last, tenantName, tenantId, userRole, reportsTo="", vendorId=""):
-    email = f"{first.lower().replace(' ','')}.{last.lower().replace(' ','')}@fencein.app"
+    email = f"{first.lower().replace(' ','')}.{last.lower().replace(' ','')}@fenceminuq.app"
     rows.append({
         "roleLevel": roleLevel,
         "user_id": user_id,
         "firstName": first,
         "lastName": last,
         "email": email,
-        "password": f"fencein@{user_id}",
+        "password": f"fenceminuq@{user_id}",
         "tenantName": tenantName,
         "tenantId": tenantId,
         "userRole": userRole,
@@ -131,7 +131,7 @@ for idx, name in enumerate(worker_names, start=1):
 
 df = pd.DataFrame(rows)
 
-output_path = "fencein_prisma_enterprise_dataset.csv"
+output_path = "fenceminuq_prisma_enterprise_dataset.csv"
 df.to_csv(output_path, index=False)
 
 print(f"CSV generated successfully with {len(df)} users.")

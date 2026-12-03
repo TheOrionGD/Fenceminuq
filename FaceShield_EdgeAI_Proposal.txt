@@ -17,7 +17,7 @@ Our vision is to secure NHAI's vast infrastructure network by establishing an un
 At the heart of FaceShield EdgeAI are four core technical innovations discovered directly within our codebase:
 1. Local Multi-Signal Passive Liveness Engine: A three-tiered offline validation pipeline combining Laplacian Texture Variance, Specular Highlight Analysis, and HSV Skin-Tone Saturation distribution to block static photos, digital screen replays, and mask attacks without expensive deep-learning models or active connections.
 2. Composite Identity Trust scoring: Replacing binary "Match/Mismatch" verification with a multi-factor confidence index (GPS distance, hardware trust, historical behavior, face similarity, and liveness scores) to enforce high-assurance access decisions.
-3. Decoupled Dual-Database Caching: Mirroring the PostgreSQL relational database (with high-performance pgvector indexes) onto a local, thread-safe SQLite cache (fencein_cache.db) for instantaneous offline 1:N searches.
+3. Decoupled Dual-Database Caching: Mirroring the PostgreSQL relational database (with high-performance pgvector indexes) onto a local, thread-safe SQLite cache (fenceminuq_cache.db) for instantaneous offline 1:N searches.
 4. Edge-Optimized Computer Vision: Real-time OpenCV-based PPE detection (helmets, high-vis vests, face masks) running locally on CPU-only edge hardware alongside UltraFace and ArcFace ONNX neural models.
 
 * Alignment with NHAI Challenge
@@ -208,7 +208,7 @@ B. Component Architecture
   |                 |                       +---------------------------+   |
   |                 v                                     |                 |
   |   +---------------------------------------------------+                 |
-  |   |           SQLite Local Database (fencein_cache.db)                  |
+  |   |           SQLite Local Database (fenceminuq_cache.db)                  |
   |   | - face_embeddings table (1:N search NumPy mirror)                 |
   |   | - worker_journey table (Offline movement tracking)                  |
   |   | - worker_risk_log & worker_risk_scores tables                       |
@@ -376,7 +376,7 @@ The FaceShield EdgeAI technology stack is fully decoupled, using proven open-sou
 | **Computer Vision**| OpenCV + NumPy | Image processing, HSV color thresholding, and NumPy matrix dot products. |
 | **Primary Database**| PostgreSQL (16+) | Central relational storage housing workforce profiles, sites, and shifts. |
 | **Vector Engine** | pgvector Extension | High-performance 512D vector similarity searches within tenant context. |
-| **Local Database**  | SQLite (sqlite3) | Local thread-safe edge mirror database (fencein_cache.db) for airgapped cache. |
+| **Local Database**  | SQLite (sqlite3) | Local thread-safe edge mirror database (fenceminuq_cache.db) for airgapped cache. |
 | **Analytics Engine**| MongoDB (NoSQL) | Central high-frequency analytics repository (audit logs, telemetry). |
 | **Security Layer** | Crypto (AES-256-CBC) | Deterministic AES encryption protecting fingerprints and local databases. |
 | **Real-time Push** | socket.io (WebSockets) | High-speed active incident pushing, live gate telemetry streams. |

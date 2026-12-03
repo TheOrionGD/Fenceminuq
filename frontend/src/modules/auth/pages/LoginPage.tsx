@@ -574,7 +574,7 @@ export default function Login() {
           </div>
 
           <div className="text-[10px] font-bold text-text-muted uppercase tracking-widest font-mono">
-            FENCEIN CENTRAL GUARD UNIT
+            FENCEMINUQ CENTRAL GUARD UNIT
           </div>
         </motion.div>
       </div>
@@ -731,7 +731,7 @@ export default function Login() {
                 <Shield className="w-5 h-5 text-white" />
               </div>
               <div>
-                <div className="text-white font-black text-sm tracking-wide font-sans">FENCEIN</div>
+                <div className="text-white font-black text-sm tracking-wide font-sans">FENCEMINUQ</div>
                 <div className="text-[9px] font-bold tracking-[0.2em] uppercase text-brand-600/70">Gateway Portal</div>
               </div>
             </div>
@@ -853,7 +853,7 @@ export default function Login() {
                         onChange={(e) => setEmail(e.target.value)}
                         required
                         className="block w-full pl-10 pr-4 py-2.5 bg-bg-primary/60 border border-border-primary/10 rounded-xl text-text-primary placeholder-brand-900/30 focus:outline-none focus:ring-1 focus:ring-brand-500/50 focus:border-brand-500 transition-all text-sm font-medium"
-                        placeholder="e.g. worker@vendor.fencein.app"
+                        placeholder="e.g. worker@vendor.fenceminuq.app"
                       />
                     </div>
                   </div>

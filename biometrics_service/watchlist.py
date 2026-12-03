@@ -1,5 +1,5 @@
 """
-watchlist.py — FenceIN Offline Watchlist Engine
+watchlist.py — Fenceminuq Offline Watchlist Engine
 ================================================
 Maintains a local SQLite watchlist of blacklisted workers, suspended
 contractors, security threats, and expired employees. Performs entirely
@@ -30,7 +30,7 @@ import numpy as np
 from typing import Optional, Dict, Any, List
 
 _CACHE_DIR = os.path.dirname(os.path.abspath(__file__))
-_CACHE_DB  = os.path.join(_CACHE_DIR, "fencein_cache.db")
+_CACHE_DB  = os.path.join(_CACHE_DIR, "fenceminuq_cache.db")
 
 _lock = threading.Lock()
 

@@ -1,5 +1,5 @@
 """
-offline_cache.py — FenceIN Offline Embedding Cache
+offline_cache.py — Fenceminuq Offline Embedding Cache
 ====================================================
 Maintains a local SQLite mirror of all enrolled face embeddings so that
 face-login and 1:1 verification continue to work even when the PostgreSQL
@@ -24,7 +24,7 @@ from typing import List, Optional, Dict, Any
 
 # ── Configuration ─────────────────────────────────────────────────────────────
 _CACHE_DIR = os.path.dirname(os.path.abspath(__file__))
-CACHE_DB_PATH = os.path.join(_CACHE_DIR, "fencein_cache.db")
+CACHE_DB_PATH = os.path.join(_CACHE_DIR, "fenceminuq_cache.db")
 
 _db_lock = threading.Lock()
 

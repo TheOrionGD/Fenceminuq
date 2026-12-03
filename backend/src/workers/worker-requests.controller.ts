@@ -42,20 +42,20 @@ export class WorkerRequestsController {
 
     // 2. Generate Predefined Corporate Email Format
     const cleanVendorName = vendor.companyName.toLowerCase().replace(/[^a-z0-9]/g, '');
-    const baseEmail = `${firstName.toLowerCase()}.${lastName.toLowerCase()}@${cleanVendorName}.fencein.app`;
+    const baseEmail = `${firstName.toLowerCase()}.${lastName.toLowerCase()}@${cleanVendorName}.fenceminuq.app`;
     
     // Deduplicate email if collision occurs
     let finalEmail = baseEmail;
     let collisionCheck = await this.prisma.user.findUnique({ where: { email: finalEmail } });
     let counter = 1;
     while (collisionCheck) {
-      finalEmail = `${firstName.toLowerCase()}.${lastName.toLowerCase()}${counter}@${cleanVendorName}.fencein.app`;
+      finalEmail = `${firstName.toLowerCase()}.${lastName.toLowerCase()}${counter}@${cleanVendorName}.fenceminuq.app`;
       collisionCheck = await this.prisma.user.findUnique({ where: { email: finalEmail } });
       counter++;
     }
 
     // 3. Assign Constant Temporary Password & Hash it
-    const tempPassword = 'Temp@FenceIn2026';
+    const tempPassword = 'Temp@Fenceminuq2026';
     const hashedPassword = await bcrypt.hash(tempPassword, 10);
 
     // 4. Save newly registered worker in database

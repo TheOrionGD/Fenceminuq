@@ -475,7 +475,7 @@ export default function SignupPage() {
                 <Shield className="w-5 h-5 text-white" />
               </div>
               <div>
-                <div className="text-white font-black text-sm tracking-wide font-sans">FENCEIN</div>
+                <div className="text-white font-black text-sm tracking-wide font-sans">FENCEMINUQ</div>
                 <div className="text-[9px] font-bold tracking-[0.2em] uppercase text-brand-600/70">Gateway Portal</div>
               </div>
             </div>

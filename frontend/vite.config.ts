@@ -14,8 +14,8 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,ico,png,svg}']
       },
       manifest: {
-        name: 'FenceIn Enterprise OS',
-        short_name: 'FenceIn',
+        name: 'Fenceminuq Enterprise OS',
+        short_name: 'Fenceminuq',
         description: 'Biometric Workforce Intelligence',
         theme_color: '#0f172a',
         background_color: '#0f172a',

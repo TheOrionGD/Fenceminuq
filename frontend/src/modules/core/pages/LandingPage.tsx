@@ -233,7 +233,7 @@ export default function LandingPage() {
               transition={{ delay: 0.3 }}
               className="mt-8 text-3xl font-black tracking-[0.3em] text-white uppercase font-sans"
             >
-              FenceIN
+              Fenceminuq
             </motion.h1>
 
             <div className="w-[180px] h-[3px] bg-neutral-850/80 mt-6 rounded-full overflow-hidden relative border border-white/5">
@@ -275,7 +275,7 @@ export default function LandingPage() {
                   onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
                 >
                   <span className="text-xl md:text-2xl font-black tracking-[0.3em] text-transparent bg-clip-text bg-gradient-to-r from-white via-brand-200 to-white uppercase font-sans select-none transition-all duration-300 group-hover:scale-105 group-hover:from-brand-300 group-hover:to-brand-300">
-                    FenceIN
+                    Fenceminuq
                   </span>
                 </div>
 
@@ -396,7 +396,7 @@ export default function LandingPage() {
                   </h1>
 
                   <p className="text-lg md:text-xl text-text-muted leading-relaxed font-light max-w-2xl">
-                    Unify your industrial workspace. FenceIn bridges tactical offline-first operations, 3D face recognition grids, and real-time geofence compliance into a military-grade workforce OS.
+                    Unify your industrial workspace. Fenceminuq bridges tactical offline-first operations, 3D face recognition grids, and real-time geofence compliance into a military-grade workforce OS.
                   </p>
 
                   <div className="flex flex-col sm:flex-row gap-4 max-w-lg">
@@ -587,7 +587,7 @@ export default function LandingPage() {
                     Unified Command & Control Architecture
                   </h3>
                   <p className="text-text-muted text-lg font-light leading-relaxed">
-                    FenceIn orchestrates multi-tiered personnel layers across physical sites and virtual geofences. Our framework ensures absolute compliance even under zero-connectivity field scenarios.
+                    Fenceminuq orchestrates multi-tiered personnel layers across physical sites and virtual geofences. Our framework ensures absolute compliance even under zero-connectivity field scenarios.
                   </p>
                 </div>
 
@@ -787,7 +787,7 @@ export default function LandingPage() {
                   </div>
 
                   <p className="text-text-muted text-lg font-light leading-relaxed">
-                    Using local computer vision and deep learning models, FenceIn maps structural face vectors dynamically. It operates directly inside browser tabs or standalone kiosks using ONNX runtime without requiring cloud-dependent matching databases, guaranteeing immediate, private clearance speeds.
+                    Using local computer vision and deep learning models, Fenceminuq maps structural face vectors dynamically. It operates directly inside browser tabs or standalone kiosks using ONNX runtime without requiring cloud-dependent matching databases, guaranteeing immediate, private clearance speeds.
                   </p>
 
                   <div className="grid grid-cols-2 gap-6">
@@ -817,7 +817,7 @@ export default function LandingPage() {
                     Haversine Geofence Checking
                   </h3>
                   <p className="text-text-muted text-lg font-light leading-relaxed">
-                    Define operational yards and site centers directly inside the dashboard. FenceIn tracks worker positions locally, checking real-time coordinates against site radius thresholds in meters using the mathematical Haversine formula.
+                    Define operational yards and site centers directly inside the dashboard. Fenceminuq tracks worker positions locally, checking real-time coordinates against site radius thresholds in meters using the mathematical Haversine formula.
                   </p>
 
                   <div className="space-y-4">
@@ -857,7 +857,7 @@ export default function LandingPage() {
                     Offline-First Infrastructure
                   </h3>
                   <p className="text-text-muted text-lg font-light leading-relaxed">
-                    Designed specifically for high-risk remote sites like offshore platforms or deep mines. With a built-in IndexedDB queue, FenceIn operates completely disconnected. When network signals reappear, the sync agent pushes cached audits to PostgreSQL without conflict.
+                    Designed specifically for high-risk remote sites like offshore platforms or deep mines. With a built-in IndexedDB queue, Fenceminuq operates completely disconnected. When network signals reappear, the sync agent pushes cached audits to PostgreSQL without conflict.
                   </p>
 
                   <div className="bg-bg-primary/80 border border-brand-500/25 p-5 rounded-2xl font-mono text-xs text-brand-300">
@@ -883,7 +883,7 @@ export default function LandingPage() {
                     Behavioral Intelligence
                   </h3>
                   <p className="text-text-muted text-lg font-light">
-                    FenceIn leverages machine learning to forecast fatigue cycles, anomalies in contractor schedules, and risk flags across high-impact facilities.
+                    Fenceminuq leverages machine learning to forecast fatigue cycles, anomalies in contractor schedules, and risk flags across high-impact facilities.
                   </p>
                 </div>
 
@@ -1030,7 +1030,7 @@ export default function LandingPage() {
                     Auditable Reporting & Analytics
                   </h3>
                   <p className="text-text-muted text-lg font-light leading-relaxed">
-                    FenceIn delivers a robust reporting framework. Generate complex payroll compliance sheets, detailed contractor rosters, geofence alarm occurrences, and biometric match percentages in one click.
+                    Fenceminuq delivers a robust reporting framework. Generate complex payroll compliance sheets, detailed contractor rosters, geofence alarm occurrences, and biometric match percentages in one click.
                   </p>
 
                   <div className="space-y-4">
@@ -1133,10 +1133,10 @@ export default function LandingPage() {
                     14 // PLATFORM COMPARISON
                   </h2>
                   <h3 className="text-4xl md:text-5xl font-black font-papyrus">
-                    The FenceIn Advantage
+                    The Fenceminuq Advantage
                   </h3>
                   <p className="text-text-muted text-lg font-light">
-                    How FenceIn bypasses legacy constraints to deliver reliable industrial-grade workforce security.
+                    How Fenceminuq bypasses legacy constraints to deliver reliable industrial-grade workforce security.
                   </p>
                 </div>
 
@@ -1147,21 +1147,21 @@ export default function LandingPage() {
                       <tr className="bg-brand-950 border-b border-border-primary/20">
                         <th className="p-5 font-mono text-xs font-bold text-brand-400 uppercase tracking-widest">Capabilities</th>
                         <th className="p-5 font-mono text-xs font-bold text-brand-400 uppercase tracking-widest">Traditional Badging</th>
-                        <th className="p-5 font-mono text-xs font-bold text-brand-400 uppercase tracking-widest bg-brand-900/30">FenceIn OS</th>
+                        <th className="p-5 font-mono text-xs font-bold text-brand-400 uppercase tracking-widest bg-brand-900/30">Fenceminuq OS</th>
                       </tr>
                     </thead>
                     <tbody className="divide-y divide-border-primary/10 text-sm">
                       {[
-                        { cap: "Offline-First Synchronization", legacy: "Requires continuous WAN connections", fencein: "Autonomous IndexedDB, instant local persistence" },
-                        { cap: "Biometric Processing Speed", legacy: "Requires cloud API calls (3-5 seconds)", fencein: "On-device WebAssembly mesh processing (20ms)" },
-                        { cap: "Identity Spoof Guarding", legacy: "None - badges easily shared or lost", fencein: "Passive liveness neural models built directly in browser" },
-                        { cap: "Geofence Enforcement", legacy: "Requires custom expensive GPS wearables", fencein: "Device-agnostic browser location tracking with audit logs" },
-                        { cap: "Role-Based Customization", legacy: "Static flat admin roles only", fencein: "9 distinct granular organizational workflows (RBAC)" }
+                        { cap: "Offline-First Synchronization", legacy: "Requires continuous WAN connections", fenceminuq: "Autonomous IndexedDB, instant local persistence" },
+                        { cap: "Biometric Processing Speed", legacy: "Requires cloud API calls (3-5 seconds)", fenceminuq: "On-device WebAssembly mesh processing (20ms)" },
+                        { cap: "Identity Spoof Guarding", legacy: "None - badges easily shared or lost", fenceminuq: "Passive liveness neural models built directly in browser" },
+                        { cap: "Geofence Enforcement", legacy: "Requires custom expensive GPS wearables", fenceminuq: "Device-agnostic browser location tracking with audit logs" },
+                        { cap: "Role-Based Customization", legacy: "Static flat admin roles only", fenceminuq: "9 distinct granular organizational workflows (RBAC)" }
                       ].map((row, idx) => (
                         <tr key={idx} className="hover:bg-bg-secondary/40 transition-colors">
                           <td className="p-5 font-bold font-papyrus text-text-primary">{row.cap}</td>
                           <td className="p-5 text-text-muted font-light">{row.legacy}</td>
-                          <td className="p-5 text-brand-300 font-bold bg-brand-900/10">{row.fencein}</td>
+                          <td className="p-5 text-brand-300 font-bold bg-brand-900/10">{row.fenceminuq}</td>
                         </tr>
                       ))}
                     </tbody>
@@ -1255,7 +1255,7 @@ export default function LandingPage() {
                     Client Success Stories
                   </h3>
                   <p className="text-text-muted text-lg font-light">
-                    How FenceIn has stabilized security parameters across high-value global enterprises.
+                    How Fenceminuq has stabilized security parameters across high-value global enterprises.
                   </p>
                 </div>
 
@@ -1267,12 +1267,12 @@ export default function LandingPage() {
                       title: "Student Researcher (CS)"
                     },
                     {
-                      quote: "For my thesis in neural biometrics, I compared FenceIn's local WASM tracking against legacy platforms. The face meshes built by Grish deliver incredible speed.",
+                      quote: "For my thesis in neural biometrics, I compared Fenceminuq's local WASM tracking against legacy platforms. The face meshes built by Grish deliver incredible speed.",
                       author: "Devicharan",
                       title: "Biometric Engineering Student"
                     },
                     {
-                      quote: "Examining FenceIn's security schemas for my cybersecurity capstone proved its absolute integrity. The JWT/AES-GCM encryption is military-grade.",
+                      quote: "Examining Fenceminuq's security schemas for my cybersecurity capstone proved its absolute integrity. The JWT/AES-GCM encryption is military-grade.",
                       author: "Hariprakash",
                       title: "Cybersecurity Undergrad"
                     },
@@ -1313,7 +1313,7 @@ export default function LandingPage() {
                     Meet the Engineering Crew
                   </h3>
                   <p className="text-text-muted text-lg font-light">
-                    The core engineers behind the robust development of FenceIn OS.
+                    The core engineers behind the robust development of Fenceminuq OS.
                   </p>
                 </div>
 
@@ -1361,7 +1361,7 @@ export default function LandingPage() {
                     },
                     {
                       q: "Is contractor biometric information protected against data leakage?",
-                      a: "Absolutely. FenceIn does not save raw photographs or video files of worker faces. Our local ONNX neural engine (UltraFace + ArcFace) extracts deterministic L2-normalized 512-dimensional vector embeddings. Cosine similarity matches are then checked directly in PostgreSQL using a pgvector index with a strict threshold of 0.55 and duplicate prevention limit of 0.82, keeping biometric PII fully private."
+                      a: "Absolutely. Fenceminuq does not save raw photographs or video files of worker faces. Our local ONNX neural engine (UltraFace + ArcFace) extracts deterministic L2-normalized 512-dimensional vector embeddings. Cosine similarity matches are then checked directly in PostgreSQL using a pgvector index with a strict threshold of 0.55 and duplicate prevention limit of 0.82, keeping biometric PII fully private."
                     },
                     {
                       q: "What role types are supported under the Role-Based Access (RBAC) engine?",
@@ -1410,7 +1410,7 @@ export default function LandingPage() {
                     </h3>
                     
                     <p className="text-text-muted text-sm md:text-base leading-relaxed mb-8 max-w-xl mx-auto font-light">
-                      Your enterprise onboarding petition is pending review. An official platform activation link with temporary credentials will be dispatched to <strong className="text-brand-400 font-mono">{requestForm.officialEmail}</strong> once cleared by FenceIN platform administration.
+                      Your enterprise onboarding petition is pending review. An official platform activation link with temporary credentials will be dispatched to <strong className="text-brand-400 font-mono">{requestForm.officialEmail}</strong> once cleared by Fenceminuq platform administration.
                     </p>
 
                     <button
@@ -1543,7 +1543,7 @@ export default function LandingPage() {
                             onChange={(e) => setRequestForm({ ...requestForm, deploymentType: e.target.value })}
                             className="w-full bg-black/60 border border-brand-500/20 focus:border-brand-500 rounded-xl px-4 py-3 text-sm text-text-primary focus:outline-none transition-all font-mono"
                           >
-                            <option value="Cloud">FenceIN Managed Cloud</option>
+                            <option value="Cloud">Fenceminuq Managed Cloud</option>
                             <option value="On-Premise">Isolated On-Premise Grid</option>
                           </select>
                         </div>
@@ -1732,7 +1732,7 @@ export default function LandingPage() {
                     Secure Your Industrial Operations base
                   </h3>
                   <p className="text-text-muted text-base md:text-lg font-light leading-relaxed">
-                    Deploy FenceIn within your workspace. Enhance identity management, eliminate badging loopholes, and guarantee compliance across remote field sites.
+                    Deploy Fenceminuq within your workspace. Enhance identity management, eliminate badging loopholes, and guarantee compliance across remote field sites.
                   </p>
 
                   <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -1759,7 +1759,7 @@ export default function LandingPage() {
                 <div className="space-y-4">
                   <div className="flex items-center space-x-2">
                     <ShieldCheck className="w-6 h-6 text-brand-500" />
-                    <span className="text-xl font-bold tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-brand-300 via-brand-400 to-brand-500 font-papyrus">FenceIn OS</span>
+                    <span className="text-xl font-bold tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-brand-300 via-brand-400 to-brand-500 font-papyrus">Fenceminuq OS</span>
                   </div>
                   <p className="text-xs text-text-muted leading-relaxed font-light">
                     The advanced biometric workforce platform engineering solid offline-first security grids for demanding global industries.
@@ -1814,7 +1814,7 @@ export default function LandingPage() {
 
               <div className="max-w-7xl mx-auto border-t border-border-primary/10 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-text-muted/65 font-mono">
                 <div>
-                  &copy; {new Date().getFullYear()} FenceIn Enterprise OS. Crafted by Girijesh, Godfrey, and Grish.
+                  &copy; {new Date().getFullYear()} Fenceminuq Enterprise OS. Crafted by Girijesh, Godfrey, and Grish.
                 </div>
                 <div className="flex space-x-6 mt-4 md:mt-0">
                   <a href="#overview" className="hover:text-brand-400">Security Policies</a>
@@ -1950,7 +1950,7 @@ function RoleMatrixWidget() {
           9-Tier Role-Based Access Matrix
         </h3>
         <p className="text-text-muted text-lg font-light leading-relaxed">
-          FenceIn guarantees a zero-trust architecture. Different organizational personas log into strictly custom-tailored command suites.
+          Fenceminuq guarantees a zero-trust architecture. Different organizational personas log into strictly custom-tailored command suites.
         </p>
       </div>
 
@@ -2096,7 +2096,7 @@ function CommandLineTerminal({ personnel }: { personnel: string[] }) {
         <div className="flex items-center space-x-2">
           <Terminal className="w-4.5 h-4.5 text-brand-400" />
           <span className="font-bold text-text-secondary uppercase tracking-widest text-[10px]">
-            FenceIn-Core-Logger.sh
+            Fenceminuq-Core-Logger.sh
           </span>
         </div>
         <div className="flex space-x-1.5">
@@ -2112,7 +2112,7 @@ function CommandLineTerminal({ personnel }: { personnel: string[] }) {
         className="p-6 min-h-[300px] max-h-[320px] overflow-y-auto space-y-3 bg-[radial-gradient(ellipse_at_bottom,rgba(51,0,0,0.2),transparent)] text-brand-300 scrollbar-thin scrollbar-thumb-brand-900 scrollbar-track-transparent"
       >
         <div className="text-[10px] text-text-muted opacity-60 mb-2">
-          FenceIn CLI Initialized. Encrypted Secure Tunnel Connected.
+          Fenceminuq CLI Initialized. Encrypted Secure Tunnel Connected.
         </div>
 
         {logs.map((log, idx) => (

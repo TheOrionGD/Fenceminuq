@@ -1,12 +1,12 @@
-# FenceIN — Complete System Architecture & Data Flow
+# Fenceminuq — Complete System Architecture & Data Flow
 
-This document details the complete end-to-end system topology, component interactions, database schemas, and workflows governing the **FenceIN Enterprise Workforce Security & Biometric Attendance Platform**. It serves as the single source of truth for architectural structure, data lineages, security pipelines, and offline-first orchestration.
+This document details the complete end-to-end system topology, component interactions, database schemas, and workflows governing the **Fenceminuq Enterprise Workforce Security & Biometric Attendance Platform**. It serves as the single source of truth for architectural structure, data lineages, security pipelines, and offline-first orchestration.
 
 ---
 
 ## 1. System Topology & Architectural Blueprint
 
-The FenceIN ecosystem utilizes a split-service design consisting of a high-performance **FastAPI Biometrics Engine** (running on Port `8000`) for media operations, computer-vision inferences, and raw biometric validation, and a structured **NestJS API Gateway** (running on Port `3456`) for enterprise business logic, tenancy, RBAC authorization, and state storage.
+The Fenceminuq ecosystem utilizes a split-service design consisting of a high-performance **FastAPI Biometrics Engine** (running on Port `8000`) for media operations, computer-vision inferences, and raw biometric validation, and a structured **NestJS API Gateway** (running on Port `3456`) for enterprise business logic, tenancy, RBAC authorization, and state storage.
 
 ```mermaid
 graph TB

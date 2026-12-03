@@ -57,7 +57,7 @@ def get_mongo_db():
         if not mongo_uri:
             return None
         _mongo_client = MongoClient(mongo_uri, serverSelectionTimeoutMS=3000, connectTimeoutMS=5000)
-        _mongo_db = _mongo_client["fencein"]
+        _mongo_db = _mongo_client["fenceminuq"]
         print("[Python Engine] ✅ MongoDB connected for telemetry.")
         return _mongo_db
     except Exception as e:
@@ -139,7 +139,7 @@ if not JWT_SECRET:
 JWT_ALGORITHM = "HS256"
 
 app = FastAPI(
-    title="FenceIn Complete Authentication & Biometrics Gateway",
+    title="Fenceminuq Complete Authentication & Biometrics Gateway",
     description="Python authentication and computer-vision microservice providing hardened identity validation",
     version="2.0.0"
 )
@@ -2218,7 +2218,7 @@ def adaptive_enroll_endpoint(payload: AdaptiveEnrollPayload, userId: str = Depen
 @app.get("/api/v1/system/overview")
 def system_overview(userId: str = Depends(get_current_user_id)):
     """
-    Returns a comprehensive system health overview for the FenceIN EdgeGuard AI platform.
+    Returns a comprehensive system health overview for the Fenceminuq EdgeGuard AI platform.
     Shows status of all modules: cache, watchlist, risk engine, Datalake, offline state.
     """
     cache_status    = offline_cache.get_cache_status()
@@ -2227,7 +2227,7 @@ def system_overview(userId: str = Depends(get_current_user_id)):
     high_risk       = len(risk_engine.get_high_risk_workers(min_level="HIGH"))
 
     return {
-        "platform":        "FenceIN EdgeGuard AI",
+        "platform":        "Fenceminuq EdgeGuard AI",
         "version":         "3.0.0",
         "capabilities": [
             "Offline Face Recognition (ArcFace 512D)",

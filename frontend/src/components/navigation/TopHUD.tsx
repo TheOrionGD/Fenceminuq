@@ -57,7 +57,7 @@ export default function TopHUD({ onSearchClick }: TopHUDProps) {
         </div>
         <div className="flex flex-col">
           <span className="text-[10px] uppercase tracking-widest font-black text-transparent bg-clip-text bg-gradient-to-r from-text-primary to-text-secondary">
-            FenceIn OS
+            Fenceminuq OS
           </span>
           <span className="text-[8px] font-mono opacity-60 tracking-wider flex items-center space-x-1">
             <ShieldCheck className={`w-2.5 h-2.5 inline ${

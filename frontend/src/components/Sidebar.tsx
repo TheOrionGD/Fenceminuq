@@ -107,7 +107,7 @@ export default function Sidebar({ onClose }: { onClose?: () => void }) {
     <div className="w-64 bg-[var(--color-sidebar-bg)] border-r border-[var(--color-border-primary)]/20 h-screen flex flex-col font-sans">
       <div className="p-6 relative">
         <h2 className="text-2xl font-black text-transparent bg-clip-text bg-gradient-to-r from-brand-400 to-brand-600 tracking-widest font-papyrus uppercase">
-          FenceIn
+          Fenceminuq
         </h2>
         <p className="text-[10px] text-brand-400/50 mt-1 uppercase tracking-widest font-bold font-mono">Enterprise OS</p>
         

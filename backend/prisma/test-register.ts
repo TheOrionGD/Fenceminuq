@@ -31,7 +31,7 @@ async function main() {
 
   // 1. Setup mock data
   const registerDto = {
-    email: 'diagnostics@fencein.app',
+    email: 'diagnostics@fenceminuq.app',
     password: 'Password123!',
     firstName: 'Diag',
     lastName: 'Test',

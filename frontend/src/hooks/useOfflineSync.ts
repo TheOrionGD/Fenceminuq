@@ -3,7 +3,7 @@ import { openDB } from 'idb';
 import type { DBSchema, IDBPDatabase } from 'idb';
 import { encryptData, decryptData } from '../utils/cryptoUtils';
 
-interface FenceInDB extends DBSchema {
+interface FenceminuqDB extends DBSchema {
   attendance_queue: {
     key: string;
     value: {
@@ -16,11 +16,11 @@ interface FenceInDB extends DBSchema {
 
 export function useOfflineSync() {
   const [isOnline, setIsOnline] = useState(navigator.onLine);
-  const [db, setDb] = useState<IDBPDatabase<FenceInDB> | null>(null);
+  const [db, setDb] = useState<IDBPDatabase<FenceminuqDB> | null>(null);
   const [pendingSyncs, setPendingSyncs] = useState(0);
 
   // Declared before useEffect to avoid stale closure captures (react-hooks/immutability)
-  const updatePendingCount = async (database: IDBPDatabase<FenceInDB> | null = db) => {
+  const updatePendingCount = async (database: IDBPDatabase<FenceminuqDB> | null = db) => {
     if (!database) return;
     const count = await database.count('attendance_queue');
     setPendingSyncs(count);
@@ -89,7 +89,7 @@ export function useOfflineSync() {
 
   useEffect(() => {
     const initDB = async () => {
-      const database = await openDB<FenceInDB>('fencein-offline-db', 1, {
+      const database = await openDB<FenceminuqDB>('fenceminuq-offline-db', 1, {
         upgrade(db) {
           db.createObjectStore('attendance_queue', { keyPath: 'id' });
         },

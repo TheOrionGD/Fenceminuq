@@ -61,7 +61,7 @@ const findCsv = () => {
 };
 
 async function main() {
-  console.log('🚀 Starting FenceIN Enterprise Dataset Seeder...');
+  console.log('🚀 Starting Fenceminuq Enterprise Dataset Seeder...');
   
   const csvFilePath = findCsv();
   if (!csvFilePath) {

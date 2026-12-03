@@ -16,7 +16,7 @@ describe('CryptoUtils', () => {
 
     expect(window.crypto.subtle.generateKey).toHaveBeenCalled();
     expect(key).toBe(mockKey);
-    expect(localStorage.getItem('fencein-offline-key')).toBeTruthy();
+    expect(localStorage.getItem('fenceminuq-offline-key')).toBeTruthy();
   });
 
   it('should encrypt and decrypt data properly', async () => {
@@ -25,7 +25,7 @@ describe('CryptoUtils', () => {
     vi.mocked(window.crypto.subtle.importKey).mockResolvedValue(mockKey);
     
     // Set a dummy key so it doesn't try to generate
-    localStorage.setItem('fencein-offline-key', 'ZHVtbXlrZXk=');
+    localStorage.setItem('fenceminuq-offline-key', 'ZHVtbXlrZXk=');
 
     const dummyCipher = new ArrayBuffer(16);
     vi.mocked(window.crypto.subtle.encrypt).mockResolvedValue(dummyCipher);

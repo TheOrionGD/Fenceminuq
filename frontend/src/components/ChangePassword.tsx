@@ -105,7 +105,7 @@ export default function ChangePassword({ forceMode = false, onSuccess }: ChangeP
                 onChange={(e) => setOldPassword(e.target.value)}
                 required
                 className="block w-full pl-10 pr-4 py-2.5 bg-slate-950/60 border border-slate-800 rounded-xl text-white placeholder-slate-700 focus:outline-none focus:ring-1 focus:ring-brand-500/50 focus:border-brand-500 transition-all text-sm font-medium"
-                placeholder={forceMode ? "Enter Temp@FenceIn2026" : "Current Password"}
+                placeholder={forceMode ? "Enter Temp@Fenceminuq2026" : "Current Password"}
               />
             </div>
           </div>

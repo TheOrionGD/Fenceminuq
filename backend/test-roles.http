@@ -1,5 +1,5 @@
 ### -------------------------------------------------------------
-### FenceIn Enterprise RBAC API Testing
+### Fenceminuq Enterprise RBAC API Testing
 ### Use VS Code REST Client extension to run these requests
 ### -------------------------------------------------------------
 
@@ -11,7 +11,7 @@ POST {{baseUrl}}/auth/login
 Content-Type: application/json
 
 {
-  "email": "superadmin@fencein.app",
+  "email": "superadmin@fenceminuq.app",
   "password": "Password123!"
 }
 
@@ -39,7 +39,7 @@ POST {{baseUrl}}/auth/login
 Content-Type: application/json
 
 {
-  "email": "vendor@fencein.app",
+  "email": "vendor@fenceminuq.app",
   "password": "Password123!"
 }
 
@@ -74,7 +74,7 @@ POST {{baseUrl}}/auth/login
 Content-Type: application/json
 
 {
-  "email": "security@fencein.app",
+  "email": "security@fenceminuq.app",
   "password": "Password123!"
 }
 
@@ -94,7 +94,7 @@ POST {{baseUrl}}/auth/login
 Content-Type: application/json
 
 {
-  "email": "supervisor@fencein.app",
+  "email": "supervisor@fenceminuq.app",
   "password": "Password123!"
 }
 
@@ -113,7 +113,7 @@ POST {{baseUrl}}/auth/login
 Content-Type: application/json
 
 {
-  "email": "worker@fencein.app",
+  "email": "worker@fenceminuq.app",
   "password": "Password123!"
 }
 

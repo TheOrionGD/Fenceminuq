@@ -1,6 +1,6 @@
 @echo off
 setlocal EnableDelayedExpansion
-title FenceIn Enterprise OS Launcher [v2.0.0-production]
+title Fenceminuq Enterprise OS Launcher [v2.0.0-production]
 color 0B
 
 :MENU
@@ -43,7 +43,7 @@ goto MENU
 cls
 cd /d "%~dp0"
 echo   ==================================================================
-echo   [!] INITIATING FENCEIN SYSTEM BOOT SEQUENCE
+echo   [!] INITIATING FENCEMINUQ SYSTEM BOOT SEQUENCE
 echo   ==================================================================
 echo.
 echo   [%date% %time%] [INFO] Allocating resources and preparing launch...
@@ -67,7 +67,7 @@ echo   [%date% %time%] [INFO] [STAGE 3/4] Verifying Environment Connection Secre
 ping 127.0.0.1 -n 2 > nul
 
 :: Spawning dedicated terminal for DB initialization and env connection testing (no pause on exit)
-start "FenceIn Setup and Verification" /wait cmd /c "color 0E && title FenceIn Setup and Verification && echo [%date% %time%] [INFO] Starting Schema Sync and Keys Test... && cd backend && echo. && echo === [1/3] Syncing Prisma Database Schema === && call npx prisma db push --schema=prisma/schema.prisma && echo. && echo === [2/3] Testing Cloudinary connection via Backend === && call npm run cloudinary:test && echo. && cd .. && echo === [3/3] Verifying All Env Connection and Secret Keys (Groq, Cloudinary, DBs) === && node test-api-keys.js && echo. && echo [SUCCESS] Database and credential verification complete! || (echo. && echo [ERROR] Database/Connection verification failed. Please check credentials. && exit /b 1)"
+start "Fenceminuq Setup and Verification" /wait cmd /c "color 0E && title Fenceminuq Setup and Verification && echo [%date% %time%] [INFO] Starting Schema Sync and Keys Test... && cd backend && echo. && echo === [1/3] Syncing Prisma Database Schema === && call npx prisma db push --schema=prisma/schema.prisma && echo. && echo === [2/3] Testing Cloudinary connection via Backend === && call npm run cloudinary:test && echo. && cd .. && echo === [3/3] Verifying All Env Connection and Secret Keys (Groq, Cloudinary, DBs) === && node test-api-keys.js && echo. && echo [SUCCESS] Database and credential verification complete! || (echo. && echo [ERROR] Database/Connection verification failed. Please check credentials. && exit /b 1)"
 
 if errorlevel 1 (
     echo   [%date% %time%] [ERROR] Verification terminal reported errors. Halting boot sequence.
@@ -132,25 +132,25 @@ echo   [%date% %time%] [INFO] [STAGE 5/5] Activating Distributed Micro-services.
 ping 127.0.0.1 -n 2 > nul
 
 echo   [%date% %time%] [ACTION] Spinning up Python Biometric OpenCV Engine (Port 8000)...
-start "FenceIn Biometrics [Python]" cmd /c "cd biometrics_service && call start_service.bat <nul"
+start "Fenceminuq Biometrics [Python]" cmd /c "cd biometrics_service && call start_service.bat <nul"
 
 :: Wait exactly 4 seconds for Python to initialize
 ping 127.0.0.1 -n 5 > nul
 
 echo   [%date% %time%] [ACTION] Spinning up NestJS API Gateway (Port 3456)...
-start "FenceIn Backend [Core]" cmd /c "color 0A && title FenceIn API Gateway [PORT: 3456] && echo [%date% %time%] [INFO] Booting NestJS Backend Engine... && cd backend && npm run start:dev <nul"
+start "Fenceminuq Backend [Core]" cmd /c "color 0A && title Fenceminuq API Gateway [PORT: 3456] && echo [%date% %time%] [INFO] Booting NestJS Backend Engine... && cd backend && npm run start:dev <nul"
 
 :: Wait exactly 5 seconds
 ping 127.0.0.1 -n 6 > nul
 
 echo   [%date% %time%] [ACTION] Spinning up Vite Interactive UI (Port 2345)...
-start "FenceIn Frontend [UI]" cmd /c "color 0D && title FenceIn User Interface [PORT: 2345] && echo [%date% %time%] [INFO] Booting React Client Engine... && cd frontend && npm run dev <nul"
+start "Fenceminuq Frontend [UI]" cmd /c "color 0D && title Fenceminuq User Interface [PORT: 2345] && echo [%date% %time%] [INFO] Booting React Client Engine... && cd frontend && npm run dev <nul"
 
 :: Wait exactly 8 seconds
 ping 127.0.0.1 -n 9 > nul
 
-echo   [%date% %time%] [ACTION] Spinning up FenceIn Guard Audit Terminal (Port 5566)...
-start "FenceIn Security Logs [REAL-TIME]" cmd /c "color 0C && title FenceIn Central Guard Audit Terminal [PORT: 5566] && echo [%date% %time%] [INFO] Booting Audit Telemetry Server... && node logs-listener.cjs <nul"
+echo   [%date% %time%] [ACTION] Spinning up Fenceminuq Guard Audit Terminal (Port 5566)...
+start "Fenceminuq Security Logs [REAL-TIME]" cmd /c "color 0C && title Fenceminuq Central Guard Audit Terminal [PORT: 5566] && echo [%date% %time%] [INFO] Booting Audit Telemetry Server... && node logs-listener.cjs <nul"
 
 echo.
 echo   [%date% %time%] [INFO] [STAGE 5/5] Finalizing System Checks...
@@ -159,7 +159,7 @@ ping 127.0.0.1 -n 11 > nul
 
 echo.
 echo   ==================================================================
-echo   [SUCCESS] FENCEIN ENTERPRISE INFRASTRUCTURE IS ONLINE
+echo   [SUCCESS] FENCEMINUQ ENTERPRISE INFRASTRUCTURE IS ONLINE
 echo   ==================================================================
 echo.
 echo   [ROUTING ENDPOINTS]
@@ -217,7 +217,7 @@ taskkill /f /im "python.exe" >nul 2>&1
 taskkill /f /im "uvicorn.exe" >nul 2>&1
 
 echo.
-echo   [%date% %time%] [SUCCESS] All FenceIn ports and services terminated.
+echo   [%date% %time%] [SUCCESS] All Fenceminuq ports and services terminated.
 echo.
 :: Auto-return to menu after 3 seconds
 ping 127.0.0.1 -n 4 > nul

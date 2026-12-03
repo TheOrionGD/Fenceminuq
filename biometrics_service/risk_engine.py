@@ -1,5 +1,5 @@
 """
-risk_engine.py — FenceIN Edge AI Risk Scoring Engine
+risk_engine.py — Fenceminuq Edge AI Risk Scoring Engine
 =====================================================
 Assigns and maintains a live risk score (0–100) for every worker based on
 their biometric and behavioural event history. All computation is local —
@@ -32,7 +32,7 @@ import threading
 from typing import Optional, Dict, Any, List
 
 _CACHE_DIR = os.path.dirname(os.path.abspath(__file__))
-_CACHE_DB  = os.path.join(_CACHE_DIR, "fencein_cache.db")
+_CACHE_DB  = os.path.join(_CACHE_DIR, "fenceminuq_cache.db")
 
 _lock = threading.Lock()
 

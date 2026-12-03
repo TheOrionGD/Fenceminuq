@@ -23,9 +23,9 @@ export const enrollmentService = {
     } catch (e: any) {
       console.warn('Backend enrollment failed, falling back to local simulation', e);
       // Local backup save
-      const localStore = JSON.parse(localStorage.getItem('fencein_offline_biometrics') || '{}');
+      const localStore = JSON.parse(localStorage.getItem('fenceminuq_offline_biometrics') || '{}');
       localStore[userId] = image;
-      localStorage.setItem('fencein_offline_biometrics', JSON.stringify(localStore));
+      localStorage.setItem('fenceminuq_offline_biometrics', JSON.stringify(localStore));
       return { success: true, message: 'Face biometric template registered locally' };
     }
   },

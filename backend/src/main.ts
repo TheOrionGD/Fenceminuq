@@ -60,7 +60,7 @@ async function bootstrap() {
 
   // Swagger OpenAPI Configuration
   const config = new DocumentBuilder()
-    .setTitle('FenceIn API')
+    .setTitle('Fenceminuq API')
     .setDescription('The Biometric Workforce Intelligence Enterprise API')
     .setVersion('1.0')
     .addBearerAuth()

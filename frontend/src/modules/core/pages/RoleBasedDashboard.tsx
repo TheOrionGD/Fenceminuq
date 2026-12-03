@@ -255,7 +255,7 @@ export default function RoleBasedDashboard() {
       const targetAdmin = orgAdmins.find(a => a.email === adminEmail);
       const adminName = targetAdmin?.name || 'Administrator';
       const companyName = targetAdmin?.organization || 'Apex Infrastructures';
-      const queryPrompt = `You are ${adminName}, the Org Admin of the organization "${companyName}". The Super Admin just sent you a direct message: "${superText}". Write an analytical, brief, realistic reply in character addressing their query. Ground your answer in FenceIN platform context (e.g. active worker monitoring, geofences, liveness check parameters). Keep it within 2 sentences. Do not mention that you are an AI or Llama model.`;
+      const queryPrompt = `You are ${adminName}, the Org Admin of the organization "${companyName}". The Super Admin just sent you a direct message: "${superText}". Write an analytical, brief, realistic reply in character addressing their query. Ground your answer in Fenceminuq platform context (e.g. active worker monitoring, geofences, liveness check parameters). Keep it within 2 sentences. Do not mention that you are an AI or Llama model.`;
 
       const response = await fetch('http://localhost:3456/api/v1/ai/query', {
         method: 'POST',
@@ -446,7 +446,7 @@ export default function RoleBasedDashboard() {
   };
 
   const config = roleConfigs[user.role] || {
-    title: 'Welcome to FenceIn',
+    title: 'Welcome to Fenceminuq',
     subtitle: 'Access restricted or role undefined.',
     basePath: '/',
     modules: []
@@ -586,7 +586,7 @@ export default function RoleBasedDashboard() {
                   <p className={`text-[10px] leading-relaxed mt-3 ${
                     theme === 'dark' ? 'text-brand-200/60' : 'text-text-muted'
                   }`}>
-                    As a Platform Head, you possess absolute boundary provisioning authorities. You have authority to approve or deny organizational boundary creation requests and provision tenant isolated schemas in accordance with FenceIN multi-tenant isolation protocols.
+                    As a Platform Head, you possess absolute boundary provisioning authorities. You have authority to approve or deny organizational boundary creation requests and provision tenant isolated schemas in accordance with Fenceminuq multi-tenant isolation protocols.
                   </p>
                 </div>
               </div>

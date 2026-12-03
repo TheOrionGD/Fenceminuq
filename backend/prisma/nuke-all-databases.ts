@@ -68,7 +68,7 @@ async function nukePostgres() {
 
 async function nukeMongoDB() {
   console.log('\n══════════════════════════════════════════════════════');
-  console.log('  🍃  MONGODB — WIPING ALL FENCEIN COLLECTIONS');
+  console.log('  🍃  MONGODB — WIPING ALL FENCEMINUQ COLLECTIONS');
   console.log('══════════════════════════════════════════════════════');
 
   if (!MONGO_URI) {
@@ -79,7 +79,7 @@ async function nukeMongoDB() {
   const client = new MongoClient(MONGO_URI);
   try {
     await client.connect();
-    const db = client.db('fencein');
+    const db = client.db('fenceminuq');
 
     const collections = [
       'audit_logs',
@@ -95,14 +95,14 @@ async function nukeMongoDB() {
       console.log(`  ✓ Cleared "${colName}" — ${result.deletedCount} documents deleted`);
     }
 
-    console.log('\n  ✅ MongoDB: All FenceIN collections wiped clean.');
+    console.log('\n  ✅ MongoDB: All Fenceminuq collections wiped clean.');
   } finally {
     await client.close();
   }
 }
 
 async function main() {
-  console.log('\n🚨 FENCEIN DATABASE NUKE UTILITY');
+  console.log('\n🚨 FENCEMINUQ DATABASE NUKE UTILITY');
   console.log('   Wiping ALL data from Supabase (PostgreSQL) and MongoDB...\n');
 
   try {

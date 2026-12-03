@@ -1,4 +1,4 @@
-const ENCRYPTION_KEY_NAME = 'fencein-offline-key';
+const ENCRYPTION_KEY_NAME = 'fenceminuq-offline-key';
 
 export async function getEncryptionKey(): Promise<CryptoKey> {
   const storedKey = localStorage.getItem(ENCRYPTION_KEY_NAME);

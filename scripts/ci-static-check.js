@@ -203,7 +203,7 @@ function walkDir(dir) {
   }
 }
 
-console.log('\n🔍 FenceIN Static Mock Data & Architecture Enforcement Detector\n');
+console.log('\n🔍 Fenceminuq Static Mock Data & Architecture Enforcement Detector\n');
 console.log('Scanning production source for banned mock/simulated data patterns...\n');
 
 for (const target of SCAN_TARGETS) {

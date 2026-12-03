@@ -27,7 +27,7 @@ const prisma = new PrismaClient({ adapter });
 
 async function main() {
   const user = await prisma.user.findFirst({
-    where: { email: 'nick.fury@fencein.app' },
+    where: { email: 'nick.fury@fenceminuq.app' },
     select: {
       id: true,
       email: true,

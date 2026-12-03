@@ -916,7 +916,7 @@ export default function DynamicRolePage({ pageKey }: DynamicRolePageProps) {
     setChatInput('');
 
     try {
-      const prompt = `You are a security supervisor assistant on the FenceIN dynamic security platform. The active authenticated user is: ${user?.email} (${user?.role}). They asked you this system query: "${userMsg}". Ground your answer in FenceIN platform context (active worker telemetry, geofences, anti-spoof liveness biometric scores, compliance checks). Write a professional, data-centric response. Keep it within 3 sentences. Do not mention that you are an AI or Llama model.`;
+      const prompt = `You are a security supervisor assistant on the Fenceminuq dynamic security platform. The active authenticated user is: ${user?.email} (${user?.role}). They asked you this system query: "${userMsg}". Ground your answer in Fenceminuq platform context (active worker telemetry, geofences, anti-spoof liveness biometric scores, compliance checks). Write a professional, data-centric response. Keep it within 3 sentences. Do not mention that you are an AI or Llama model.`;
 
       const res = await fetch('http://localhost:3456/api/v1/ai/query', {
         method: 'POST',
@@ -2332,7 +2332,7 @@ export default function DynamicRolePage({ pageKey }: DynamicRolePageProps) {
             </div>
             
             <p className={`text-[11px] mb-6 max-w-xl ${theme === 'dark' ? 'text-brand-400/70' : 'text-text-secondary'}`}>
-              {t('Configure your personal biometric credentials. FenceIN biometric credentials are L2-normalized and projected down to 128D geometric vectors, fully isolated under strict 1:1 user scoping.')}
+              {t('Configure your personal biometric credentials. Fenceminuq biometric credentials are L2-normalized and projected down to 128D geometric vectors, fully isolated under strict 1:1 user scoping.')}
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">

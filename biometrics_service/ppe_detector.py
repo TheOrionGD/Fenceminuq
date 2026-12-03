@@ -1,5 +1,5 @@
 """
-ppe_detector.py — FenceIN PPE Compliance Detection Engine
+ppe_detector.py — Fenceminuq PPE Compliance Detection Engine
 ==========================================================
 Detects Personal Protective Equipment (PPE) in a full-frame camera image
 using purely OpenCV colour and region analysis — no extra ML models, zero

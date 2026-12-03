@@ -7,7 +7,7 @@ dotenv.config({ path: path.join(__dirname, '../.env') });
 const pool = new pg.Pool({ connectionString: process.env.DATABASE_URL });
 
 async function main() {
-  console.log('🔍 Querying PostgreSQL for nick.fury@fencein.app face embedding data...');
+  console.log('🔍 Querying PostgreSQL for nick.fury@fenceminuq.app face embedding data...');
 
   const res = await pool.query(`
     SELECT 
@@ -16,7 +16,7 @@ async function main() {
       "faceRegistered", 
       "faceEmbedding"::text AS "faceEmbeddingRaw"
     FROM users 
-    WHERE email = 'nick.fury@fencein.app'
+    WHERE email = 'nick.fury@fenceminuq.app'
   `);
 
   const record = res.rows[0];

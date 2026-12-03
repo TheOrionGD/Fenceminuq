@@ -180,7 +180,7 @@ export default function HolographicPortal({ isOpen, onClose }: HolographicPortal
                 <h1 className="text-xl md:text-2xl font-black uppercase tracking-widest text-transparent bg-clip-text bg-gradient-to-r from-text-primary to-text-secondary">
                   HOLOGRAPHIC COMMAND CONSOLE
                 </h1>
-                <p className="text-[10px] font-mono text-brand-400 opacity-60">SESSION_ID: FENCEIN_PORTAL_SECURE_v1.0</p>
+                <p className="text-[10px] font-mono text-brand-400 opacity-60">SESSION_ID: FENCEMINUQ_PORTAL_SECURE_v1.0</p>
               </div>
             </div>
 
@@ -286,7 +286,7 @@ export default function HolographicPortal({ isOpen, onClose }: HolographicPortal
                 </div>
               ))}
             </div>
-            <span>© 2026 FENCEIN LABS INC.</span>
+            <span>© 2026 FENCEMINUQ LABS INC.</span>
           </div>
         </motion.div>
       )}

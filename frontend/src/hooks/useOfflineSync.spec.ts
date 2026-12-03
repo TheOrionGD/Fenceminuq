@@ -33,7 +33,7 @@ describe('useOfflineSync', () => {
       expect(result.current.isOnline).toBe(navigator.onLine);
     });
 
-    expect(idb.openDB).toHaveBeenCalledWith('fencein-offline-db', 1, expect.any(Object));
+    expect(idb.openDB).toHaveBeenCalledWith('fenceminuq-offline-db', 1, expect.any(Object));
     expect(result.current.isOnline).toBe(navigator.onLine);
     expect(mockDb.count).toHaveBeenCalledWith('attendance_queue');
   });

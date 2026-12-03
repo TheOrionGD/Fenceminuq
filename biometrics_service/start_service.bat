@@ -1,9 +1,9 @@
 @echo off
-title FenceIn Advanced Biometric Engine [Python / FastAPI]
+title Fenceminuq Advanced Biometric Engine [Python / FastAPI]
 color 0E
 
 echo ==================================================================
-echo   FENCEIN ADVANCED BIOMETRIC ENGINE INITIALIZER
+echo   FENCEMINUQ ADVANCED BIOMETRIC ENGINE INITIALIZER
 echo   ==================================================================
 echo.
 echo   [SYSTEM DATE]: %date%

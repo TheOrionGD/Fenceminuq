@@ -26,7 +26,7 @@ const server = http.createServer((req, res) => {
 
         // Cyber-industrial ANSI terminal formatting:
         // Crimson background (\x1b[41m\x1b[37m\x1b[1m)
-        const badge = '\x1b[41m\x1b[37m\x1b[1m FENCEIN AUDIT \x1b[0m';
+        const badge = '\x1b[41m\x1b[37m\x1b[1m FENCEMINUQ AUDIT \x1b[0m';
         // Cyan color (\x1b[36m)
         const timeStr = `\x1b[36m[${timestamp}]\x1b[0m`;
         // Pink/Magenta color (\x1b[35m)
@@ -67,7 +67,7 @@ server.listen(PORT, () => {
   console.log(' |_|    |_____|_| \\_|\\_____|_____|_____|_| \\_|');
   console.log('\x1b[0m');
   console.log('\x1b[31m  ==================================================================\x1b[0m');
-  console.log('\x1b[37m\x1b[1m             FENCEIN CENTRAL GUARD AUDIT TELEMETRY TERMINAL\x1b[0m');
+  console.log('\x1b[37m\x1b[1m             FENCEMINUQ CENTRAL GUARD AUDIT TELEMETRY TERMINAL\x1b[0m');
   console.log('\x1b[31m  ==================================================================\x1b[0m');
   console.log(`\n\x1b[33m  [STATUS]: Listening on Port ${PORT}... awaiting frontend security logs...\x1b[0m\n`);
 });

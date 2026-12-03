@@ -30,7 +30,7 @@ export interface WorkerRequest {
 }
 
 /** Key used for the offline enrollment queue (not a fallback data cache). */
-const OFFLINE_QUEUE_KEY = 'fencein_enrollment_offline_queue';
+const OFFLINE_QUEUE_KEY = 'fenceminuq_enrollment_offline_queue';
 
 export const workerRequestService = {
   /**

@@ -1,5 +1,5 @@
 """
-antispoof.py — FenceIN Extended Anti-Spoofing & Deepfake Detection Engine
+antispoof.py — Fenceminuq Extended Anti-Spoofing & Deepfake Detection Engine
 ==========================================================================
 Extends the basic 3-signal passive liveness in face_auth.py with five
 additional signals targeting digital replay attacks, deepfake videos, and

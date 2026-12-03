@@ -1,8 +1,8 @@
-# FenceIN Architecture Enforcement: Zero-Mock Telemetry Policy
+# Fenceminuq Architecture Enforcement: Zero-Mock Telemetry Policy
 
 ## Overview
 
-This document defines the **strict, non-negotiable rules** governing how data flows through the FenceIN platform. These rules are enforced at CI time via `scripts/ci-static-check.js` and must be respected by every engineer contributing to this codebase.
+This document defines the **strict, non-negotiable rules** governing how data flows through the Fenceminuq platform. These rules are enforced at CI time via `scripts/ci-static-check.js` and must be respected by every engineer contributing to this codebase.
 
 ---
 

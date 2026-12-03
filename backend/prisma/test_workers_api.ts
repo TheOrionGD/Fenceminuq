@@ -4,8 +4,8 @@ async function main() {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
-        email: 'nick.fury@fencein.app',
-        password: 'fencein@SA001'
+        email: 'nick.fury@fenceminuq.app',
+        password: 'fenceminuq@SA001'
       })
     });
     const loginData = await loginRes.json() as any;

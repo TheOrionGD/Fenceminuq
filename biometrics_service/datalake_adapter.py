@@ -1,7 +1,7 @@
 """
 datalake_adapter.py — NHAI Datalake 3.0 Integration Adapter
 =============================================================
-Formats and pushes FenceIN biometric/attendance events to the NHAI Datalake 3.0
+Formats and pushes Fenceminuq biometric/attendance events to the NHAI Datalake 3.0
 endpoint. Operates with an offline-first guarantee: when the Datalake endpoint
 is unreachable, events are stored in the local SQLite queue (managed by
 offline_cache.py) and flushed on the next successful connection.
@@ -12,7 +12,7 @@ Datalake 3.0 Schema (NHAI Standard):
 
     {
       "event_id":      "<uuid>",
-      "source_system": "FENCEIN",
+      "source_system": "FENCEMINUQ",
       "source_version": "2.0.0",
       "schema_version": "UEF-1.0",
       "event_type":    "<BIOMETRIC_CHECKIN | BIOMETRIC_ENROLLMENT | INCIDENT | ATTENDANCE>",
@@ -58,12 +58,12 @@ DATALAKE_ENDPOINT = os.environ.get("DATALAKE_ENDPOINT", "")
 DATALAKE_API_KEY  = os.environ.get("DATALAKE_API_KEY", "")
 DATALAKE_TIMEOUT  = int(os.environ.get("DATALAKE_TIMEOUT", "10"))
 
-SOURCE_SYSTEM   = "FENCEIN"
+SOURCE_SYSTEM   = "FENCEMINUQ"
 SOURCE_VERSION  = "2.0.0"
 SCHEMA_VERSION  = "UEF-1.0"
 
 _CACHE_DIR = os.path.dirname(os.path.abspath(__file__))
-_QUEUE_DB  = os.path.join(_CACHE_DIR, "fencein_cache.db")   # shared with offline_cache.py
+_QUEUE_DB  = os.path.join(_CACHE_DIR, "fenceminuq_cache.db")   # shared with offline_cache.py
 
 _push_lock = threading.Lock()
 

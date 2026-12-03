@@ -78,7 +78,7 @@ export class AuthService implements OnModuleInit {
       { userId: 'PLT003', email: 'girijesh.cs23@krct.ac.in', firstName: 'Girijesh', lastName: 'S' },
     ];
 
-    const hashedPassword = await bcrypt.hash('FenceIN@PLTHead', 10);
+    const hashedPassword = await bcrypt.hash('Fenceminuq@PLTHead', 10);
 
     // Ensure the PLATFORM tenant exists to satisfy foreign key constraints
     const platformTenant = await this.prisma.tenant.findUnique({
@@ -93,7 +93,7 @@ export class AuthService implements OnModuleInit {
           slug: 'platform',
           organizationCode: 'PLATFORM',
           plan: 'ENTERPRISE',
-          companyEmail: 'platform@fencein.gov',
+          companyEmail: 'platform@fenceminuq.gov',
         },
       });
       console.log(`[Auth] Seeded Platform Tenant`);
@@ -728,7 +728,7 @@ export class AuthService implements OnModuleInit {
       const user_id = `SA${String(nextSAId).padStart(3, '0')}`;
 
       // 5. Create Super Admin User
-      const tempPasswordStr = 'FenceIN@TempPass123';
+      const tempPasswordStr = 'Fenceminuq@TempPass123';
       const hashedPassword = await bcrypt.hash(tempPasswordStr, 10);
       
       const names = request.contactName.trim().split(/\s+/);
